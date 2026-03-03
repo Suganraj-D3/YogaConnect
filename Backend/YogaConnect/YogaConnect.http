@@ -1,0 +1,6 @@
+@YogaConnect_HostAddress = http://localhost:5249
+
+GET {{YogaConnect_HostAddress}}/
+Accept: application/json
+
+###

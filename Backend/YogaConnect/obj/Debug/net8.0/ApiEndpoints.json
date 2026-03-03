@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "YogaConnect.Controllers.LessonsController",
+    "Method": "GetTitles",
+    "RelativePath": "api/Lessons",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YogaConnect.Controllers.LessonsController",
+    "Method": "GetOrCreateUser",
+    "RelativePath": "api/Lessons/{uname}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uname",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YogaConnect.Controllers.LessonsController",
+    "Method": "AddProgress",
+    "RelativePath": "api/Lessons/{uname}/{lesson_id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uname",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "lesson_id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YogaConnect.Controllers.LessonsController",
+    "Method": "GetCount",
+    "RelativePath": "api/Lessons/{uname}/learning-count",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uname",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "YogaConnect.Controllers.LessonsController",
+    "Method": "DeleteProgress",
+    "RelativePath": "api/Lessons/{uname}/learning-count",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uname",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
